@@ -1,0 +1,3 @@
+C:/Users/melnyk/Desktop/linux2/build/CMakeFiles/calculator.dir
+C:/Users/melnyk/Desktop/linux2/build/CMakeFiles/edit_cache.dir
+C:/Users/melnyk/Desktop/linux2/build/CMakeFiles/rebuild_cache.dir
